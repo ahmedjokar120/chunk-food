@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | CrushFood</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff8f2;
+      color: #222;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      color: #ff6600;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #eee;
+      font-size: 15px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background-color: #ff6600;
+      color: #000;
+    }
+
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 10%;
+      gap: 40px;
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .about-text h1 {
+      font-size: 36px;
+      color: #ff6600;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      font-size: 16px;
+      color: #444;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .about-image {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .about-image img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background-color: #1a1a1a;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+
+
+
+
+
+    ::-webkit-scrollbar{
+    width: 10px;
+
+}
+::-webkit-scrollbar-thumb{
+    border-radius: 20px;
+    background-color: #ff511c;
+
+}
+
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">CrushFood</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="can.html">Menu</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact us.html">Contact</a>
+     
+    </nav>
+  </header>
+
+  <section class="about-section">
+    <div class="about-text">
+      <h1>About CrushFood</h1>
+      <p>
+        At CrushFood, we craft bold, flavorful meals that satisfy your cravings and leave you smiling.
+        Whether you're in the mood for a juicy burger, loaded fries, or spicy wings — we've got you covered.
+      </p>
+      <p>
+        Our story began with a passion for real food made fast and fresh. We use only top-quality ingredients,
+        grill with care, and serve with a side of awesome vibes.
+      </p>
+    </div>
+    <div class="about-image">
+      <img src="images (11).jpg" alt="About CrushFood">
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 CrushFood. All rights reserved.
+  </footer>
+
+</body>
+</html>

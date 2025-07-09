@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | CrushFood</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fffaf3;
+      color: #222;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      color: #ff6600;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #eee;
+      font-size: 15px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background-color: #ff6600;
+      color: #000;
+    }
+
+    .gallery-section {
+      padding: 60px 5%;
+      text-align: center;
+    }
+
+    .gallery-section h1 {
+      font-size: 36px;
+      color: #ff6600;
+      margin-bottom: 40px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .gallery-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .gallery-card .content {
+      padding: 15px;
+      text-align: left;
+    }
+
+    .gallery-card h3 {
+      color: #ff6600;
+      font-size: 18px;
+      margin: 10px 0 5px;
+    }
+
+    .gallery-card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    footer {
+      background-color: #1a1a1a;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">CrushFood</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html" class="active">Gallery</a>
+    </nav>
+  </header>
+
+  <section class="gallery-section">
+    <h1>Explore Our Food Gallery</h1>
+    <div class="gallery-grid" id="gallery"></div>
+  </section>
+
+  <footer>
+    &copy; 2025 CrushFood. All rights reserved.
+  </footer>
+
+  <script>
+    const foodGallery = [
+      {
+        img: "https://i.ibb.co/yVf08c1/b1.jpg",
+        title: "Beef Burger",
+        desc: "Juicy beef patty with cheese and special sauce."
+      },
+      {
+        img: "",
+        title: "Loaded Fries",
+        desc: "Cheesy fries topped with meat & jalapeños."
+      },
+      {
+        img: "https://i.ibb.co/qdsPCmH/b3.jpg",
+        title: "Chicken Wrap",
+        desc: "Grilled chicken wrap with fresh veggies."
+      },
+      {
+        img: "https://i.ibb.co/Z2B7w6C/b4.jpg",
+        title: "Hot Wings",
+        desc: "Crispy spicy wings served with garlic dip."
+      },
+      {
+        img: "https://i.ibb.co/cvYczcn/salad.jpg",
+        title: "Green Salad",
+        desc: "Fresh salad with feta, olives and tomatoes."
+      },
+      {
+        img: "https://i.ibb.co/1rmCvPF/dessert.jpg",
+        title: "Lava Cake",
+        desc: "Warm chocolate cake with molten center."
+      }
+    ];
+
+    const gallery = document.getElementById("gallery");
+    for (let i = 0; i < 5; i++) {
+      foodGallery.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "gallery-card";
+        card.innerHTML = `
+          <img src="${item.img}" alt="${item.title}">
+          <div class="content">
+            <h3>${item.title}</h3>
+            <p>${item.desc}</p>
+          </div>
+        `;
+        gallery.appendChild(card);
+      });
+    }
+  </script>
+
+</body>
+</html>
