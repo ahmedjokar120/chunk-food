@@ -1,9 +1,4 @@
-*,::after,::before{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
 
-}
 body{
     margin: 0 100px;
     background-color: #f3cdbb;
@@ -156,8 +151,11 @@ input{
 
 .ahmed h1{
     text-align: center;
-    color: #ff511c;
+    color: white;
     font-size: 40px;
+    background-color: #ff6600;
+    border-radius: 20px;
+
 }
 
  .menu-container {
